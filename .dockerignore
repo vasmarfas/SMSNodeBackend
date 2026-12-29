@@ -1,0 +1,13 @@
+**
+!requirements.txt
+!LICENSE
+!README.md
+!README.en.md
+!/*.py
+!core/
+!core/**/*.py
+!core/demo/demo_seed_data.json
+!message_handlers/
+!message_handlers/**/*.py
+**/__pycache__/
+**/.env*

@@ -19,7 +19,10 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Copy project
-COPY . .
+COPY LICENSE README.md README.en.md ./
+COPY *.py ./
+COPY core/ ./core/
+COPY message_handlers/ ./message_handlers/
 
 # Create logs directory
 RUN mkdir -p logs
